@@ -77,7 +77,7 @@
 }
 
 .adm-animations-disabled {
-  background-color: white;
+  background-color: rgba(4, 30, 34, 0.6);
   color: black;
 }
 
@@ -91,7 +91,7 @@
 }
 
 .adm-animations-disabled .adm-terminal-control {
-  background-color: white;
+  background-color: rgba(4, 30, 34, 0.6);
 }
 
 .adm-animations-disabled .adm-home-link {

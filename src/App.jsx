@@ -42,6 +42,7 @@ import BoilerBlockchain from "./Pages/BoilerBlockchain";
 import Larp from "./Pages/Larp";
 // import Langnav from "./Pages/langnav";
 import ScrollRestoration from "./Pages/scrollToTop";
+import PondBackground from "./Pages/PondBackground";
 import "./App.css";
 
 function AppContent() {
@@ -71,6 +72,7 @@ function AppContent() {
         <IntroAnimation onComplete={handleIntroComplete} />
       ) : ( */}
         <>
+          <PondBackground />
           <ScrollRestoration />
           {/* <Langnav /> */}
           <Routes>
@@ -112,6 +114,7 @@ function AppContent() {
             <Route path="/ai" element={<AILounge />} />
             <Route path="/freemoney" element={<FreeMoney />} />
             <Route path="/admin" element={<Admin />} />
+            <Route path="/pond" element={null} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </>

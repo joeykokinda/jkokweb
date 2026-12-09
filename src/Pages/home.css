@@ -211,7 +211,7 @@
   align-items: start;
   justify-content: center;
   width: 100%;
-  max-width: 1600px;
+  max-width: 1280px;
 }
 
 .home-card {
@@ -288,7 +288,7 @@ figure.home-tile:hover {
 .home-tile {
   display: flex;
   flex-direction: column;
-  border: 1px solid rgba(38, 51, 31, 0.25);
+  border: 1px solid rgba(116, 220, 199, 0.25);
   background: var(--cream);
   color: var(--ink);
   text-decoration: none;
@@ -297,7 +297,7 @@ figure.home-tile:hover {
 
 .home-tile:hover {
   transform: translate(-2px, -2px);
-  box-shadow: 3px 3px 0 rgba(38, 51, 31, 0.35);
+  box-shadow: 3px 3px 0 rgba(116, 220, 199, 0.35);
 }
 
 .home-tile img {
@@ -305,7 +305,7 @@ figure.home-tile:hover {
   width: 100%;
   aspect-ratio: 1 / 1;
   object-fit: cover;
-  border-bottom: 1px solid rgba(38, 51, 31, 0.25);
+  border-bottom: 1px solid rgba(116, 220, 199, 0.25);
 }
 
 .home-tile strong {
@@ -340,7 +340,7 @@ figure.home-tile:hover {
   aspect-ratio: 4 / 5;
   object-fit: cover;
   object-position: center 30%;
-  border: 1px solid rgba(38, 51, 31, 0.2);
+  border: 1px solid rgba(116, 220, 199, 0.2);
 }
 
 .home-feature-link img,
@@ -467,7 +467,7 @@ figure.home-tile:hover {
 .home-panel-right .home-feature,
 .home-panel-etc .home-feature {
   padding: 0.4rem;
-  border: 1px solid rgba(38, 51, 31, 0.25);
+  border: 1px solid rgba(116, 220, 199, 0.25);
   background: var(--cream);
 }
 
@@ -482,7 +482,7 @@ figure.home-tile:hover {
 
 .home-feature-link:hover {
   transform: translate(-2px, -2px);
-  box-shadow: 3px 3px 0 rgba(38, 51, 31, 0.35);
+  box-shadow: 3px 3px 0 rgba(116, 220, 199, 0.35);
 }
 
 .home-feature.home-feature-big img {
@@ -520,8 +520,8 @@ figure.home-tile:hover {
 .home-pipeline-box {
   margin-top: 1.4rem;
   padding: 0.8rem 0.9rem 0.7rem;
-  border: 1px solid rgba(38, 51, 31, 0.3);
-  background: rgba(255, 253, 246, 0.6);
+  border: 1px solid rgba(116, 220, 199, 0.3);
+  background: rgba(4, 30, 34, 0.5);
 }
 
 .home-pipeline-box .ascii-pipeline {
@@ -612,4 +612,37 @@ figure.home-tile:hover {
     animation: none;
     transform: rotate(45deg) translateX(139%) rotate(-45deg);
   }
+}
+
+/* One calm sheet for all home content; the pond is the frame around it */
+.home-layout {
+  padding: 0.75rem;
+  border: var(--border);
+  background: rgba(5, 27, 31, 0.94);
+  box-shadow: var(--shadow);
+}
+
+.home-layout .glass {
+  background: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border-color: transparent;
+  box-shadow: none;
+}
+
+@media (min-width: 1181px) {
+  .home-layout .home-card {
+    border-inline: 1px solid rgba(116, 220, 199, 0.16);
+  }
+}
+
+.home-panel .home-panel-button {
+  border: var(--border);
+  background: none;
+  color: var(--ink);
+}
+
+.home-panel .home-panel-button:hover {
+  background: var(--sun);
+  color: var(--cream);
 }

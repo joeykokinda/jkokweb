@@ -1,21 +1,23 @@
 :root {
-  --sky: #2b93d6;
-  --sky-deep: #1f6fb0;
-  --sky-light: #a9dcf7;
-  --sun: #ffc21a;
-  --sun-deep: #f2a800;
-  --sun-soft: #ffe08a;
-  --cream: #fffdf6;
-  --cream-2: #fff7e6;
-  --leaf: #6fa83c;
-  --ink: #26331f;
-  --ink-soft: #55634c;
-  --white: #ffffff;
+  /* Pond theme: names are legacy (sky/sun/cream), values are water, koi and leaf */
+  --sky: #3fb5a3;
+  --sky-deep: #74dcc7;
+  --sky-light: #17504e;
+  --sun: #f08a3c;
+  --sun-deep: #ffa45c;
+  --sun-soft: rgba(240, 138, 60, 0.28);
+  --cream: #0a2c30;
+  --cream-2: #0f3a3d;
+  --leaf: #7cc65a;
+  --lotus: #e2668f;
+  --ink: #e2f3e6;
+  --ink-soft: #9cc4b5;
+  --white: #0d3337;
   --radius: 0px;
   --radius-sm: 0px;
-  --shadow: 0 10px 40px rgba(31, 111, 176, 0.18);
-  --shadow-sm: 0 4px 14px rgba(31, 111, 176, 0.12);
-  --border: 1px solid rgba(255, 255, 255, 0.55);
+  --shadow: 0 10px 40px rgba(0, 0, 0, 0.45);
+  --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.35);
+  --border: 1px solid rgba(116, 220, 199, 0.3);
 }
 
 body,
@@ -38,44 +40,26 @@ html {
   box-sizing: border-box;
 }
 
-/* Shared fixed sunflower background for the whole site */
+/* Shared fixed animated pond background for the whole site (PondBackground.jsx) */
 .app {
   position: relative;
   min-height: 100vh;
 }
 
-.app::before {
-  content: "";
+.pond-background {
   position: fixed;
   inset: 0;
+  width: 100%;
+  height: 100%;
   z-index: -2;
-  background-image: url("./images/bgimage.jpg");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-}
-
-/* Very light wash so the bright sky/sunflowers show through the glass */
-.app::after {
-  content: "";
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  background: linear-gradient(
-    180deg,
-    rgba(255, 255, 255, 0.08) 0%,
-    rgba(255, 255, 255, 0.14) 55%,
-    rgba(255, 255, 255, 0.22) 100%
-  );
+  background: #06262a;
 }
 
 /* Shared Apple-style frosted glass surface */
 .glass {
-  background: rgba(255, 253, 246, 0.82);
-  backdrop-filter: blur(14px) saturate(1.2);
-  -webkit-backdrop-filter: blur(14px) saturate(1.2);
+  background: rgba(5, 27, 31, 0.94);
   border: var(--border);
-  box-shadow: var(--shadow), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+  box-shadow: var(--shadow);
 }
 
 a {
@@ -119,7 +103,7 @@ a:hover {
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
-  background: rgba(255, 255, 255, 0.4);
+  background: rgba(4, 30, 34, 0.6);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   color: var(--sky-deep);
@@ -134,7 +118,7 @@ a:hover {
 }
 
 .back-btn:hover {
-  background: rgba(255, 255, 255, 0.65);
+  background: rgba(4, 30, 34, 0.6);
   color: var(--ink);
 }
 
